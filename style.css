@@ -1,0 +1,152 @@
+
+
+body{
+    margin: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: rgb(235, 233, 233);
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding:20px;
+}
+nav ul{
+    list-style: none;
+    padding: 0;
+}
+.nav_menu{
+    display: flex;
+    align-items: center;
+    background-color:white;
+}
+.nav_item{
+    padding: 10px;
+    flex-grow: 1;
+    text-align: center;
+}
+.nav_item a{
+    font-weight: bold;
+    padding: 10px;
+}
+.nav_item a:hover{
+   color: rgb(239, 87, 32);
+   transition: 0.3s;
+}
+.sub_menu{
+    position: relative;
+}
+.sub_menu:hover{
+    background-color:beige;
+    transition: 0.3s;
+}
+.sub_menu ul{
+    position: absolute;
+    top:30px;
+    left:0;
+    width: 100%;
+    box-sizing: border-box;
+    opacity: 0;
+    visibility: hidden;
+    background-color:beige;
+    transition: 0.3s;
+}
+
+.sub_menu:hover ul{
+    opacity: 1;
+    visibility: visible;
+     transition: 0.3s;
+     
+}
+.row{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.product_card{
+    max-width: 280px;
+    max-height: 420px;
+    padding: 10px;
+    box-sizing: border-box;
+    background-color:white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+.product_card:hover{
+    box-shadow: 0 5px 15px gray;
+    transform: scale(1.02) translateY(-5px);
+   
+}
+.product_card img{
+    width: 150px;
+    height: 150px;
+    
+}
+.description{
+    color:  rgba(27, 27, 26, .6);
+}
+.title{
+   font-size: 17px;
+   font-weight: bold;
+}
+.title:hover{
+    color: rgb(239, 87, 32);
+    transition: 0.3s;
+}
+.price{
+    color: black;
+    font-size: 22px;
+}
+.price span{
+    text-decoration: line-through;
+    color: darkolivegreen;
+    font-size: 15px;
+    margin-left: 15px;
+}
+.btn{
+    display: flex;
+    align-items: center;
+}
+.btn_buy{
+    padding: 10px;
+    background-color: rgb(247, 125, 81);
+    border: none;
+    color: white;
+}
+.btn_buy:hover{
+    background-color:rgb(223, 61, 12) ;
+}
+.heart_icon{
+    margin-left: 20px;
+}
+.heart_icon svg{
+   stroke: rgb(17, 17, 17);
+}
+.heart_icon svg:hover{
+   stroke:rgb(223, 61, 12);
+}
+
+
+@media screen and (width <= 480px) {
+ .nav_menu{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+ }
+ .product_card{
+    width: 100%;
+ }
+ .row{
+     justify-content: center;
+ }
+ .sub_menu ul{
+    top: 0;
+    left: 110px;
+ }
+}
+
